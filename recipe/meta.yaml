@@ -3,7 +3,7 @@
 
 package:
   name: r-gggenes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 21396e3b885cb0fb94616d3bdfddb406eb17c349aac909c2b173cfc13d3c640f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
